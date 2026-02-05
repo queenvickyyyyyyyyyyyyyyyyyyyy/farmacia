@@ -46,7 +46,7 @@ public class Principal {
         sc.close();
     }
 
-    // ================= medicamento =================
+    // ========teste para add================================
 
     private static void adicionarProduto(Scanner sc, Farmacia farmacia) {
 
